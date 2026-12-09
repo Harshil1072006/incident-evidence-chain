@@ -1,0 +1,26 @@
+{
+  "events": [
+    {
+      "sequence": 1,
+      "evidence_id": "E-001",
+      "event": "Incident opened",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "digest": "aaaf3197a84d818f98a65069317fe212346069f05654eb347c1e3f32ef3efb28"
+    },
+    {
+      "sequence": 2,
+      "evidence_id": "E-002",
+      "event": "Host alert attached",
+      "previous_hash": "aaaf3197a84d818f98a65069317fe212346069f05654eb347c1e3f32ef3efb28",
+      "digest": "f81915a8be1e621c1694e2408ad59a26eb8ab0d59356aceb4db0290201439532"
+    },
+    {
+      "sequence": 4,
+      "evidence_id": "E-004",
+      "event": "Containment record attached",
+      "previous_hash": "f81915a8be1e621c1694e2408ad59a26eb8ab0d59356aceb4db0290201439532",
+      "digest": "a3fd475f59b4303997f07dab05165d2406ec211968c11737044e7dfe6aa0eaff"
+    }
+  ],
+  "expected_head": "a3fd475f59b4303997f07dab05165d2406ec211968c11737044e7dfe6aa0eaff"
+}

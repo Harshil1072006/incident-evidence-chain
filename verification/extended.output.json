@@ -1,0 +1,61 @@
+{
+  "broken_chains": 0,
+  "chains": [
+    {
+      "chain": "INC-41",
+      "head": "7e17b073a01a8d88e6c184f68578766bacb3a7585d5ddbeeb682dde9981dd325",
+      "issues": [],
+      "last_anchored_sequence": 2,
+      "provenance": {
+        "A1": {
+          "artifact_sha256": "06ada57c26aa5cf429e9f2c0a99e3e4a42daecd45fc4c955d7c1399ab4227ae8",
+          "custodian": "analyst-1",
+          "sequence": 1,
+          "source": "sensor-west"
+        },
+        "A2": {
+          "artifact_sha256": "e0ef56d6eb603d9ffe87e74c28b8210b0ea93839e2ea4fb64f1fc2c66e95e391",
+          "custodian": "analyst-2",
+          "sequence": 2,
+          "source": "ticket-system"
+        }
+      },
+      "status": "anchored",
+      "unanchored_records": 0,
+      "verified_checkpoints": [
+        {
+          "authority": "evidence-vault",
+          "sequence": 2
+        }
+      ]
+    },
+    {
+      "chain": "INC-73",
+      "head": "c0552a8729644cc5528778037d13a06b19a2b85689330ee2fa0cbd22c17a0999",
+      "issues": [],
+      "last_anchored_sequence": 1,
+      "provenance": {
+        "B1": {
+          "artifact_sha256": "39610bca9443fdb6ae772d781954447c0bb23c05bcb2f08e72d6cc5f70209726",
+          "custodian": "analyst-3",
+          "sequence": 1,
+          "source": "sensor-east"
+        },
+        "B2": {
+          "artifact_sha256": "f6441161b5da9315df77b8a7908bb2ef396e39ae545ae8cf728e8fb74d17294c",
+          "custodian": "analyst-3",
+          "sequence": 2,
+          "source": "ticket-system"
+        }
+      },
+      "status": "unanchored_tail",
+      "unanchored_records": 1,
+      "verified_checkpoints": [
+        {
+          "authority": "evidence-vault",
+          "sequence": 1
+        }
+      ]
+    }
+  ]
+}

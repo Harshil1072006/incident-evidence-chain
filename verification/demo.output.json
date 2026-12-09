@@ -1,0 +1,14 @@
+{
+  "evidence_count": 3,
+  "head": "a3fd475f59b4303997f07dab05165d2406ec211968c11737044e7dfe6aa0eaff",
+  "head_anchored": true,
+  "intact": false,
+  "issues": [
+    {
+      "first_missing": 3,
+      "kind": "gap",
+      "last_missing": 3,
+      "sequence": 4
+    }
+  ]
+}

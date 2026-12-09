@@ -1,0 +1,28 @@
+{
+  "role": "Amigo Security Operations Intern",
+  "project": "incident-evidence-chain",
+  "tests_passed": 10,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "beac7db3e33a7411ed1406d851a6b0d08de7a791f39e449240d556a7ff02bd79",
+      "output_sha256": "a2fe2498b055446c265b53e4ed027741f8d9e358d352674422cdfea4a6a598f8",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "evidence_count",
+        "head",
+        "head_anchored",
+        "intact",
+        "issues"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "51e273859378157efa0c96c99c4ec8448574985f0e5c174c2619c5baa80928b1",
+      "output_sha256": "8752b70b3a9744e2808980a87068c2ebac405c5872f53d064dfaadb1fd86cfa4",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "broken_chains",
+        "chains"
+      ]
+    }
+  }
+}
